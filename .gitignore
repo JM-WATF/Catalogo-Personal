@@ -1,0 +1,14 @@
+# Archivos que genera Python al ejecutar
+__pycache__/
+*.pyc
+
+# Entorno virtual (lo veremos en la lección 2)
+.venv/
+
+# Contraseñas y configuración privada (para la base de datos)
+.env
+
+# Ajustes personales del editor y del sistema
+.vscode/
+.DS_Store
+Thumbs.db
