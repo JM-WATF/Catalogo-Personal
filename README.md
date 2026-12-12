@@ -6,3 +6,5 @@
 # Tecnologias Utilizadas
 
 - Python, Mysql,   integrar js con css, y lo que vaya investigando. 
+
+# Proximos Pasos
