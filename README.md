@@ -8,3 +8,4 @@
 - Python, Mysql,   integrar js con css, y lo que vaya investigando. 
 
 # Proximos Pasos
+- La idea es desarrollando por pasos, para retomar la programacion Estructurada. 
